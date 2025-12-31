@@ -1,0 +1,10 @@
+Rice 50 65
+Oil 120 150
+Sugar 90 110
+Salt 30 45
+Flour 55 70
+Lentil 95 125
+Milk 60 80
+Egg 10 13
+Soap 35 50
+Tea 180 220
