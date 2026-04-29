@@ -1,6 +1,6 @@
-# 1st Year Project: Business Management System
+#  Project: Business Management System
 
-This is an **academic project** developed during the **first year of B.Sc. CSE**.  
+This is an **academic project** developed during the ** B.Sc. CSE**.  
 It is a **console-based Business Management System** built using **C++**.
 
 ## Features
